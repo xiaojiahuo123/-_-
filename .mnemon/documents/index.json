@@ -1,4 +1,30 @@
 {
   "version": 1,
-  "documents": []
+  "documents": [
+    {
+      "id": "d64df7ba-2792-49d0-a4e2-4cffd2600c38",
+      "title": "考公笔记库维护手册：图片入库、资料分析.md 结构与推送流程",
+      "description": "Obsidian 考公笔记库（E:\\ProjectMy\\笔记\\考公）的课件图片入库约定与校验清单、资料分析.md 当前结构与待补小节、Git 推送流程及已知网络问题。",
+      "status": "active",
+      "filename": "md-d64df7ba.md",
+      "relativePath": "documents/active/md-d64df7ba.md",
+      "sourcePaths": [
+        "资料分析.md",
+        "资料分析笔记/images",
+        "_看板/备考规划.md",
+        "README.md",
+        ".gitignore"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-0f46c06a-4979-4c64-90eb-86a843a401bb"
+      ],
+      "createdAt": "2026-12-10T13:54:40.038Z",
+      "updatedAt": "2026-12-10T13:54:40.038Z",
+      "lastAccessedAt": "2026-12-10T14:11:36.518Z",
+      "revision": 1,
+      "contentHash": "337c89d1b58a3c9fba4e29d02d70bbdcb09d664d0dd6404c3d3270884b712156",
+      "sizeBytes": 4679,
+      "memoryBodyIds": []
+    }
+  ]
 }
