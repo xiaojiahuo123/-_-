@@ -20,10 +20,33 @@
       ],
       "createdAt": "2026-12-10T13:54:40.038Z",
       "updatedAt": "2026-12-10T13:54:40.038Z",
-      "lastAccessedAt": "2026-12-10T14:11:36.518Z",
+      "lastAccessedAt": "2026-12-14T13:03:53.718Z",
       "revision": 1,
       "contentHash": "337c89d1b58a3c9fba4e29d02d70bbdcb09d664d0dd6404c3d3270884b712156",
       "sizeBytes": 4679,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a7066413-12f3-450d-97b0-1a2423b38e4c",
+      "title": "时政热点日报工作流（考公 Obsidian 库）",
+      "description": "考公 Obsidian 库「时政热点」每晚 21:00 定时日报的运行流程：文件命名与 frontmatter、11+3 章节结构、重复触发幂等与停机补写规则、地方时政覆盖要求、来源优先级与回读校验清单。",
+      "status": "active",
+      "filename": "obsidian-a7066413.md",
+      "relativePath": "documents/active/obsidian-a7066413.md",
+      "sourcePaths": [
+        "时政热点/2026-12-13 国内时政热点汇总.md",
+        "时政热点/2026-12-08 国内时政热点汇总.md",
+        "时政热点/_模板与约定.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-c7dd0636-6231-4502-9b37-93b02e5f1d7a"
+      ],
+      "createdAt": "2026-12-13T13:12:40.992Z",
+      "updatedAt": "2026-12-13T13:12:40.992Z",
+      "lastAccessedAt": "2026-12-14T13:03:53.718Z",
+      "revision": 1,
+      "contentHash": "fff8a2d6c7d22b5857e3f8425c0b78b9d656e596177f51a365bdb120a4020b7d",
+      "sizeBytes": 4402,
       "memoryBodyIds": []
     }
   ]
